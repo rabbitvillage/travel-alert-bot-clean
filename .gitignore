@@ -1,0 +1,32 @@
+# Secrets
+.env
+.env.*
+!.env.example
+.telegram_bot_token
+
+# Runtime state
+status.txt
+.status.*
+
+# Data / logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+logs/
+
+# Python caches / virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ruff_cache/
+.pytest_cache/
+
+# Backups
+*.bak*
+*.before-*
+*-backup*
+
+# OS
+.DS_Store
